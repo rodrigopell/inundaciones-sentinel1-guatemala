@@ -1,0 +1,26 @@
+evento,clase_worldcover,ha_unet,ha_otsu,pct_de_la_clase_en_el_area
+eta,Árboles,3558.3,1764.3,1.76
+eta,Arbustos,36.0,15.3,1.8
+eta,Pastizal,16506.8,9002.8,15.33
+eta,Cultivos,2438.6,1575.4,45.63
+eta,Urbano,45.9,23.7,2.07
+eta,Suelo desnudo,54.6,32.4,5.47
+eta,Agua permanente,416.7,250.6,1.62
+eta,Humedal herbáceo,202.5,131.5,16.82
+iota,Árboles,2902.1,1696.4,1.44
+iota,Arbustos,37.6,20.9,1.88
+iota,Pastizal,13569.2,8549.6,12.6
+iota,Cultivos,2127.9,1562.2,39.82
+iota,Urbano,44.4,27.2,2.0
+iota,Suelo desnudo,53.7,41.2,5.38
+iota,Agua permanente,373.1,267.4,1.45
+iota,Humedal herbáceo,165.1,133.4,13.71
+retiro,Árboles,809.9,302.3,0.4
+retiro,Arbustos,10.2,2.0,0.51
+retiro,Pastizal,5425.4,2068.6,5.04
+retiro,Cultivos,1217.2,614.0,22.78
+retiro,Urbano,14.2,3.9,0.64
+retiro,Suelo desnudo,26.7,15.6,2.68
+retiro,Agua permanente,139.2,85.2,0.54
+retiro,Humedal herbáceo,150.8,83.9,12.53
+retiro,Manglar,0.0,0.0,0.0

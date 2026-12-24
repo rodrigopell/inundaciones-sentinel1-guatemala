@@ -1,0 +1,20 @@
+# Datos pesados y modelos: viven en Google Drive
+*.tif
+*.tiff
+*.pt
+*.pth
+*.ckpt
+*.zip
+sen1floods11/
+local_sen1floods11/
+escenas/
+checkpoints/
+salidas/
+
+# Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env

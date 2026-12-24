@@ -1,0 +1,17 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "valle_motagua",
+        "descripcion": "Valle bajo del río Motagua (Morales, Puerto Barrios) y extremo este del lago de Izabal",
+        "crs_trabajo": "EPSG:32615"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-89.05, 15.35], [-88.40, 15.35], [-88.40, 15.78], [-89.05, 15.78], [-89.05, 15.35]]]
+      }
+    }
+  ]
+}

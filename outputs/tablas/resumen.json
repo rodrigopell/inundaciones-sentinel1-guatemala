@@ -1,0 +1,27 @@
+{
+  "area_de_interes": "valle_motagua",
+  "bbox_wgs84": [
+    -89.05,
+    15.35,
+    -88.4,
+    15.78
+  ],
+  "crs": "EPSG:32615",
+  "fuente_s1": "sentinel-1-grd",
+  "fechas_utc": {
+    "previa": "2020-10-26",
+    "eta": "2020-11-07",
+    "iota": "2020-11-19",
+    "retiro": "2020-12-01"
+  },
+  "mejor_epoca": 43,
+  "iou_agua_validacion": 0.663,
+  "encoder": "resnet34",
+  "epocas": 60,
+  "umbral_probabilidad": 0.5,
+  "filtros": {
+    "agua_permanente_gsw_pct": 80,
+    "pendiente_maxima_grados": 5.0,
+    "area_minima_px": 20
+  }
+}
